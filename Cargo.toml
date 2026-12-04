@@ -1,0 +1,14 @@
+[package]
+name = "inventario_rust_mysql"
+version = "0.1.0"
+edition = "2021"
+description = "Sistema CRUD de inventario con Rust, MySQL y patron DAO"
+license = "MIT"
+repository = "https://github.com/USUARIO/inventario-rust-mysql"
+
+[dependencies]
+anyhow = "1"
+dotenvy = "0.15"
+sqlx = { version = "0.8", features = ["runtime-tokio-rustls", "mysql", "macros", "rust_decimal"] }
+rust_decimal = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
